@@ -5,6 +5,7 @@ using System.Data;
 using System.Drawing;
 using System.Linq;
 using System.Text;
+using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
@@ -15,6 +16,12 @@ namespace _3NLIDTS_HazielGomez_04c
         public Form1()
         {
             InitializeComponent();
+            tbNombre.TextChanged += validarNombre;
+            tbApellido.TextChanged += validarApellido;
+            tbEdad.TextChanged += validarEdad;
+            tbEstatura.TextChanged += validarEstatura;
+            tbTelefono.TextChanged += validarTelefono;
+            
         }
 
         private void btnBorrar_Click(object sender, EventArgs e)
@@ -39,13 +46,46 @@ namespace _3NLIDTS_HazielGomez_04c
             if (rbMaculino.Checked)
             {
                 genero = "Masculino";
-            } else if (rbFemenino.Checked)
+            }
+            else if (rbFemenino.Checked)
             {
                 genero = "Femenino";
             }
             string datos = $"Nombre: {nombre}\r\nApellidos :{apellido}\r\n" +
                 $"Edad :{edad}\r\n" + $"Estatura :{estatura}\r\n";
-            MessageBox.Show(datos, "Valores Resgistrados", MessageBoxButtons.OK, MessageBoxIcon.Question);
+            MessageBox.Show(datos, "Valores Resgistrados", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
+
+
+        private void validarNombre(object sender, EventArgs e)
+        {
+            TextBox textbox = (TextBox)sender;
+            if (!EsTextoValido(textbox.Text))
+            {
+                MessageBox.Show("Por favor ingrese un texto (Letras y espacio)", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                textbox.Clear();
+            }
+        }
+        private void validarApellido(object sender, EventArgs e)
+        {
+
+        }
+        private void validarEdad(object sender, EventArgs e)
+        {
+
+        }
+        private void validarEstatura(object sender, EventArgs e)
+        {
+
+        }
+        private void validarTelefono(object sender, EventArgs e)
+        {
+
+        }
+        
+        private bool EsTextoValido(string valor)
+        {
+            return Regex.IsMatch(valor, @"[A-Za-z]");
         }
     }
 }
