@@ -39,8 +39,8 @@
             this.tbEstatura = new System.Windows.Forms.TextBox();
             this.tbEdad = new System.Windows.Forms.TextBox();
             this.gbGenero = new System.Windows.Forms.GroupBox();
-            this.rbMaculino = new System.Windows.Forms.RadioButton();
             this.rbFemenino = new System.Windows.Forms.RadioButton();
+            this.rbMaculino = new System.Windows.Forms.RadioButton();
             this.btnGuardar = new System.Windows.Forms.Button();
             this.btnBorrar = new System.Windows.Forms.Button();
             this.gbGenero.SuspendLayout();
@@ -138,17 +138,6 @@
             this.gbGenero.TabStop = false;
             this.gbGenero.Text = "Genero";
             // 
-            // rbMaculino
-            // 
-            this.rbMaculino.AutoSize = true;
-            this.rbMaculino.Location = new System.Drawing.Point(63, 36);
-            this.rbMaculino.Name = "rbMaculino";
-            this.rbMaculino.Size = new System.Drawing.Size(89, 20);
-            this.rbMaculino.TabIndex = 0;
-            this.rbMaculino.TabStop = true;
-            this.rbMaculino.Text = "Masculino";
-            this.rbMaculino.UseVisualStyleBackColor = true;
-            // 
             // rbFemenino
             // 
             this.rbFemenino.AutoSize = true;
@@ -159,6 +148,17 @@
             this.rbFemenino.TabStop = true;
             this.rbFemenino.Text = "Femenino";
             this.rbFemenino.UseVisualStyleBackColor = true;
+            // 
+            // rbMaculino
+            // 
+            this.rbMaculino.AutoSize = true;
+            this.rbMaculino.Location = new System.Drawing.Point(63, 36);
+            this.rbMaculino.Name = "rbMaculino";
+            this.rbMaculino.Size = new System.Drawing.Size(89, 20);
+            this.rbMaculino.TabIndex = 0;
+            this.rbMaculino.TabStop = true;
+            this.rbMaculino.Text = "Masculino";
+            this.rbMaculino.UseVisualStyleBackColor = true;
             // 
             // btnGuardar
             // 
@@ -202,7 +202,7 @@
             this.Controls.Add(this.lbNombre);
             this.DoubleBuffered = true;
             this.Name = "Form1";
-            this.Text = "Actividad 04 - Formulario";
+            this.Text = " ";
             this.gbGenero.ResumeLayout(false);
             this.gbGenero.PerformLayout();
             this.ResumeLayout(false);
